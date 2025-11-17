@@ -1,0 +1,20 @@
+<div class="container mt-3 mx-auto w-50">
+  <h1>Welcome to the longest word-game!</h1>
+  <h2>Here is your grid:</h2>
+  <div class="grid">
+    <% @letters.each do |letter| %>
+    <div class="letter-box">
+      <%= letter %>
+    </div>
+    <% end %>
+  </div>
+
+  <form action="score" method="POST" data-turbo="false" class="input-group mt-4 mx-auto w-50">
+    <input type="text" class="form-control" placeholder="Your word" name="word" aria-label="player's word" aria-describedby="button-addon2">
+    <button type="submit" class="btn btn-primary">Play now</button>
+    <%= hidden_field_tag :authenticity_token, form_authenticity_token %>
+    <%= hidden_field_tag :letters, @letters %>
+
+  </form>
+
+</div>

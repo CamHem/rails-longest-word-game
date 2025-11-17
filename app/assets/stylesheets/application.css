@@ -13,3 +13,27 @@
  *= require_tree .
  *= require_self
  */
+
+ .container {
+  text-align: center;
+ }
+
+ .link {
+  text-decoration: none;
+ }
+
+ .grid {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content:center ;
+  gap: 5px;
+ }
+
+ .letter-box {
+  background-color: rgb(102, 0, 255);
+  padding: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  color: white;
+ }
